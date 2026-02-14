@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>TaskFlow <span>Pro</span></h1>
+
+    <form id="task-form">
+        <input type="text" id="task-input" placeholder="Nueva tarea..." required>
+        <input type="date" id="task-date">
+        <button type="submit">Agregar</button>
+    </form>
+
+    <ul id="task-list"></ul>
+</div>
+
+<div id="notification" class="notification hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
